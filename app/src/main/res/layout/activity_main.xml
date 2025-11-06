@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:orientation="vertical"
     android:padding="16dp"
-    android:background="@color/white"
+    android:background="@color/light_gray"
     android:gravity="center_horizontal"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -15,7 +15,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:textAlignment="center"
-        android:text="My Restaurant"
+        android:text="@string/my_restaurant"
         android:textSize="32sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp"/>
@@ -29,27 +29,33 @@
             style="?attr/materialButtonOutlinedStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Starters"/>
+            app:backgroundTint="@color/toggle_button_color"
+            android:textColor="@color/toggle_text_color"
+            android:text="@string/starters"/>
         <com.google.android.material.button.MaterialButton
             android:id="@+id/button2"
             style="?attr/materialButtonOutlinedStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Main dishes"/>
+            app:backgroundTint="@color/toggle_button_color"
+            android:textColor="@color/toggle_text_color"
+            android:text="@string/main_dishes"/>
         <com.google.android.material.button.MaterialButton
             android:id="@+id/button3"
             style="?attr/materialButtonOutlinedStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Desserts"/>
+            app:backgroundTint="@color/toggle_button_color"
+            android:textColor="@color/toggle_text_color"
+            android:text="@string/desserts"/>
     </com.google.android.material.button.MaterialButtonToggleGroup>
 
-    <!--<androidx.cardview.widget.CardView
+    <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:backgroundTint="@color/white"
         app:cardCornerRadius="16dp"
-        android:padding="16dp">-->
+        android:padding="16dp">
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -59,28 +65,33 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="16dp"
                 android:orientation="horizontal">
-                <ImageView
+                <androidx.cardview.widget.CardView
                     android:layout_width="128dp"
                     android:layout_height="128dp"
-                    android:src="@color/purple_200"
-                    android:id="@+id/image_dish1">
-                </ImageView>
+                    app:cardCornerRadius="16dp">
+                  <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                      android:src="@color/black"
+                    android:contentDescription="@string/image_1"
+                    android:id="@+id/image_dish1"/>
+                </androidx.cardview.widget.CardView>
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:layout_marginLeft="16dp"
+                    android:layout_marginStart="16dp"
                     android:orientation="vertical">
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:id="@+id/title_dish1"
                         android:textStyle="bold"
-                        android:text="Title"/>
+                        android:text="@string/title"/>
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:id="@+id/description_dish1"
-                        android:text="Description"/>
+                        android:text="@string/description"/>
                 </LinearLayout>
             </LinearLayout>
             <LinearLayout
@@ -88,28 +99,33 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="16dp"
                 android:orientation="horizontal">
-                <ImageView
+                <androidx.cardview.widget.CardView
                     android:layout_width="128dp"
                     android:layout_height="128dp"
-                    android:src="@color/purple_200"
-                    android:id="@+id/image_dish2">
-                </ImageView>
+                    app:cardCornerRadius="16dp">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@color/black"
+                        android:contentDescription="@string/image_2"
+                        android:id="@+id/image_dish2"/>
+                </androidx.cardview.widget.CardView>
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:layout_marginLeft="16dp"
+                    android:layout_marginStart="16dp"
                     android:orientation="vertical">
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:id="@+id/title_dish2"
                         android:textStyle="bold"
-                        android:text="Title"/>
+                        android:text="@string/title"/>
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:id="@+id/description_dish2"
-                        android:text="Description"/>
+                        android:text="@string/description"/>
                 </LinearLayout>
             </LinearLayout>
             <LinearLayout
@@ -117,32 +133,37 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="16dp"
                 android:orientation="horizontal">
-                <ImageView
+                <androidx.cardview.widget.CardView
                     android:layout_width="128dp"
                     android:layout_height="128dp"
-                    android:src="@color/purple_200"
-                    android:id="@+id/image_dish3">
-                </ImageView>
+                    app:cardCornerRadius="16dp">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@color/black"
+                        android:contentDescription="@string/image_3"
+                        android:id="@+id/image_dish3"/>
+                </androidx.cardview.widget.CardView>
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:layout_marginLeft="16dp"
+                    android:layout_marginStart="16dp"
                     android:orientation="vertical">
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:id="@+id/title_dish3"
                         android:textStyle="bold"
-                        android:text="Title"/>
+                        android:text="@string/title"/>
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:id="@+id/description_dish3"
-                        android:text="Description"/>
+                        android:text="@string/description"/>
                 </LinearLayout>
             </LinearLayout>
 
         </LinearLayout>
-    <!--</androidx.cardview.widget.CardView>-->
+    </androidx.cardview.widget.CardView>
 
 </LinearLayout>

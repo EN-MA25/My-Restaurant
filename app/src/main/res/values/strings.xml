@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">My Restaurant</string>
+    <string name="my_restaurant">My Restaurant</string>
+    <string name="starters">Starters</string>
+    <string name="main_dishes">Main dishes</string>
+    <string name="desserts">Desserts</string>
+    <string name="description">Description</string>
+    <string name="title">Title</string>
+    <string name="image_1">Image 1</string>
+    <string name="image_2">Image 2</string>
+    <string name="image_3">Image 3</string>
+    <string name="starter1_title">Citrus-Cured Salmon Rose</string>
+    <string name="starter2_title">Truffle Cauliflower Velouté</string>
+    <string name="starter3_title"><![CDATA[Caramelized Fig & Goat Cheese Tartlet]]></string>
+    <string name="starter1_description">Delicate ribbons of house-cured salmon shaped into a rose, served with yuzu crème fraîche, pickled fennel, and dill oil.\n</string>
+    <string name="starter2_description">A silky cauliflower soup finished with black-truffle espuma, toasted hazelnuts, and a drizzle of chive oil.</string>
+    <string name="starter3_description">Warm, flaky tartlet filled with whipped goat cheese, topped with roasted figs, micro-thyme, and a balsamic reduction.</string>
+    <string name="main_dish1_title">Rosemary-Smoked Lamb Saddle</string>
+    <string name="main_dish2_title">Glacier Cod à la Citron</string>
+    <string name="main_dish3_title">Wild Mushroom Mille-Feuille</string>
+    <string name="main_dish1_description">Tender lamb saddle roasted on the bone, served with parsnip purée, charred baby carrots, and a rosemary–red wine jus.</string>
+    <string name="main_dish2_description">Pan-seared cod with a crisp skin, complemented by champagne–lemon beurre blanc, sea asparagus, and saffron potatoes.</string>
+    <string name="main_dish3_description">Layers of crisp puff pastry filled with caramelized onions, chanterelles, and truffle cream, finished with grilled asparagus and herb oil.</string>
+    <string name="dessert1_title">Midnight Chocolate Sphere</string>
+    <string name="dessert2_title">Lemon Verbena Cloud</string>
+    <string name="dessert3_title">Poached Pear Opera</string>
+    <string name="dessert1_description">A warm caramel sauce is poured tableside over a dark-chocolate sphere, revealing a core of hazelnut praline mousse and raspberry compote.</string>
+    <string name="dessert2_description">A light lemon-verbena mousse atop almond sponge, served with candied citrus peel and a chilled basil-lime granita.</string>
+    <string name="dessert3_description">Vanilla-poached pear layered with almond dacquoise, silky vanilla cream, and espresso glaze, finished with gold-dust cocoa nibs.</string>
 </resources>
